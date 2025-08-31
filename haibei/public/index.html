@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>海蓓辅料及外发生产管理系统</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        secondary: '#36CFC9',
+                        neutral: '#F5F7FA',
+                        dark: '#1D2129',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .bg-gradient-primary {
+                background: linear-gradient(135deg, #165DFF 0%, #0E42D2 100%);
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .transition-custom {
+                transition: all 0.3s ease;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen flex items-center justify-center p-4">
+    <div class="w-full max-w-6xl bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row">
+        <!-- 左侧蓝色区域 -->
+        <div class="w-full md:w-1/2 bg-gradient-primary p-8 md:p-12 text-white flex flex-col justify-between">
+            <div>
+                <h1 class="text-[clamp(1.8rem,5vw,2.5rem)] font-bold mb-4 text-shadow">
+                    海蓓辅料及外发生产管理系统
+                </h1>
+                <p class="text-blue-100 mb-8 text-lg">
+                    高效管理生产流程，提升工作效率
+                </p>
+                
+                <div class="space-y-6 mt-12">
+                    <div class="flex items-start">
+                        <div class="bg-white/20 p-3 rounded-lg mr-4">
+                            <i class="fa fa-file-text-o text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-1">合同管理</h3>
+                            <p class="text-blue-100">高效管理合同与货号信息，实时追踪生产进度</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="bg-white/20 p-3 rounded-lg mr-4">
+                            <i class="fa fa-cubes text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-1">物料管理
